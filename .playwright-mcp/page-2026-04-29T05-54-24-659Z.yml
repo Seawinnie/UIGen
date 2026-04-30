@@ -1,0 +1,33 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: "Redesign the user profile card as an NFT collector card in the style of Angry Apes / Bored Ape Yacht Club. Dark theme with a near-black background (#0d0d0d), gold/amber accents (#f5a623), and neon green (#39ff14) highlights. The card should have: a pixelated SVG ape avatar drawn inline (simple geometric shapes — dark fur, angry brow, sunglasses, gold chain), an NFT token ID like \"#4269\", a rarity badge, trait chips (Fur, Eyes, Hat, Mouth), an ETH price, and Buy Now / Make Offer buttons. Add a subtle animated shimmer on the card border. Make it feel like a premium NFT marketplace listing."
+            - img [ref=e60]
+          - generic [ref=e63]:
+            - img [ref=e66]
+            - generic [ref=e72]:
+              - img [ref=e73]
+              - generic [ref=e75]: Generating...
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [disabled] [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [selected] [ref=e31]
+          - tab "Code" [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e40]:
+        - img [ref=e42]
+        - heading "Welcome to UI Generator" [level=3] [ref=e44]
+        - paragraph [ref=e45]: Start building React components with AI assistance
+        - paragraph [ref=e46]: Ask the AI to create your first component to see it live here
+  - alert [ref=e47]

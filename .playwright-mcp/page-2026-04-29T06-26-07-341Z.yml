@@ -1,0 +1,41 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - generic [ref=e6]:
+          - button [ref=e45] [cursor=pointer]:
+            - img [ref=e46]
+          - button
+          - link "Homepage" [ref=e7] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e8]
+          - tablist [ref=e61]:
+            - button [expanded] [ref=e62] [cursor=pointer]:
+              - img [ref=e63]
+        - generic [ref=e24]:
+          - link "2m 53s Ipswich R7" [ref=e65] [cursor=pointer]:
+            - /url: /races/1357714/field
+          - generic [ref=e66]:
+            - button [disabled] [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+            - button [expanded] [ref=e70] [cursor=pointer]:
+              - button [ref=e71]:
+                - img [ref=e72]
+            - button [disabled] [ref=e75] [cursor=pointer]:
+              - img [ref=e76]
+          - button "MB" [ref=e78] [cursor=pointer]:
+            - generic [ref=e80]: MB
+    - main [ref=e27]:
+      - generic [ref=e83]:
+        - heading "Welcome, Michael" [level=1] [ref=e84]
+        - list [ref=e85]:
+          - listitem [ref=e86]:
+            - link "Today's meetings" [ref=e87] [cursor=pointer]:
+              - /url: /calendar/today
+          - listitem [ref=e88]:
+            - link "Tomorrow's meetings" [ref=e89] [cursor=pointer]:
+              - /url: /calendar/tomorrow
+          - listitem [ref=e90]:
+            - link "Yesterday's meetings" [ref=e91] [cursor=pointer]:
+              - /url: /calendar/yesterday
+  - generic [ref=e44]: TopRate
